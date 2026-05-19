@@ -80,7 +80,7 @@ No se incluye ningún fichero de cookies en el proyecto.
 
 ## Referencia
 - Por favor, cita este script usando la siguiente entrada BibTex:
-
+```
 @misc{scraper_asjalcoy_2026,
   author       = {Garc\'ia Cerd\'a, Ra\'ul and Mu{\~n}oz Guillena, Rafael},
   title        = {ASJALCOY Scraper}, 
@@ -88,6 +88,7 @@ No se incluye ningún fichero de cookies en el proyecto.
   institution  = {Language and Information Systems Group (GPLSI) and Centro de Inteligencia Digital (CENID), University of Alicante (UA)},
   howpublished = {\url{https://github.com/gplsi/asjalcoy-scrapper}}
 }
+```
 
 ## Financiación
 
