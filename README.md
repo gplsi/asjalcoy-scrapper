@@ -7,7 +7,7 @@ Script para descargar los audios del canal de YouTube de la Associació de Sant 
 - Descarga el canal completo con `yt-dlp`.
 - Extrae el audio en MP3 y lo guarda en `mp3/{titulo}.mp3`.
 - Registra la metadata bruta en `index_raw.jsonl`: `title` y `duration`.
-- Genera `index.json` con los MP3 que existen en disco.
+- Genera `index.json` con los MP3 que existen en el disco.
 - Elimina o descarta audios por debajo de una duración mínima y genera `index_limpio.json`.
 - Usa `download_archive.txt` para evitar redescargas en ejecuciones sucesivas.
 
@@ -76,7 +76,7 @@ python .\run_pipeline.py all --cookies-from-browser chrome
 
 Para descargar desde YouTube puede ser necesario usar cookies de una sesión válida. Cada usuario debe generar su propio fichero de cookies, por ejemplo con `Get cookies locally` u otra extensión similar para Chrome, y pasarlo al script con `--cookies-file`.
 
-No se incluye ningún fichero de cookies en el proyecto.
+No se incluye ningún fichero de cookies en el proyecto, y al ser tan pocos archivos, pueden no ser necesarios.
 
 ## Referencia
 - Por favor, cita este script usando la siguiente entrada BibTex:
